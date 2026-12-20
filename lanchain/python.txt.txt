@@ -1,0 +1,2 @@
+python is a programming language which is used to build the web applications and ai applications.
+python provide various tools to build mobile applications and which help to develop the applications
